@@ -17,7 +17,6 @@ Most days I move between Laravel, React, Vue, and FastAPI, with PostgreSQL under
 **[RolePort](https://github.com/FrancisCodex/roleport)** &nbsp;·&nbsp; <sub>[live ↗](https://roleport.vercel.app)</sub><br>
 Open-source localized Job Hunting Application
 
-
 **[NestSeeker](https://github.com/FrancisCodex/NestSeeker)** &nbsp;·&nbsp; <sub>[live ↗](https://nestseeker.vercel.app)</sub><br>
 A decision-support platform helping renters compare properties with more confidence.
 
@@ -26,6 +25,16 @@ One workspace for students, coordinators, and training agencies to manage OJT pr
 
 **[Cosmos Coffee](https://github.com/FrancisCodex/Cosmos_ServerSide)**<br>
 A coffee ordering concept built around secure transactions and a calm storefront.
+
+<br>
+
+### Hobby Projects
+
+**[MetroRisk](https://github.com/FrancisCodex/disaster-simulator)** &nbsp;·&nbsp; <sub>[live ↗](https://metrorisk.vercel.app)</sub><br>
+MetroRisk: a 3D city disaster simulator in the browser. Prepare a generated city for an earthquake or typhoon, then watch it unfold
+
+**[ApexAssault](https://github.com/FrancisCodex/ApexAssault)** &nbsp;·&nbsp; <sub>[live ↗](https://apex-assault.vercel.app)</sub><br>
+A 3D web-based game that simulates classic Dogfight game.
 
 <br>
 
